@@ -8,7 +8,7 @@ A atualização preserva as preferências existentes. O seletor reúne também a
 
 ## [1.0.1](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.1)
 
-Corrige o globo genérico que podia aparecer no lugar do ícone de um jogo.
+Corrige o globo genérico que podia aparecer no lugar do ícone de atalhos `.url` de sites, aplicativos e jogos.
 
 - O Nicho lê o ícone local indicado no atalho `.url`.
 - Se a unidade ainda estiver indisponível, o Nicho tenta novamente quando o Windows anuncia a chegada de um dispositivo ou após 30 segundos.
