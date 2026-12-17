@@ -2,7 +2,7 @@
 
 **Seus atalhos aparecem quando você passa o mouse.** O Nicho organiza a área de trabalho do Windows em gavetas que se recolhem quando você sai de cima delas.
 
-[**Baixar o Nicho 1.0.0 para Windows x64**](https://github.com/dev-davidandrade/nicho/releases/download/v1.0.0/Nicho-Setup-1.0.0.exe) · [Verificar o download](#verificar-o-download) · [Manual](MANUAL.md) · [Histórico](CHANGELOG.md)
+[**Baixar o Nicho 1.0.1 para Windows x64**](https://github.com/dev-davidandrade/nicho/releases/download/v1.0.1/Nicho-Setup-1.0.1.exe) · [Verificar o download](#verificar-o-download) · [Manual](MANUAL.md) · [Histórico](CHANGELOG.md)
 
 | Em repouso | Com o mouse sobre a gaveta |
 | :--- | :--- |
@@ -32,13 +32,13 @@
 
 ## Verificar o download
 
-Use a [versão oficial](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.0). O instalador 1.0.0 não tem assinatura digital. Na pasta do download, execute no PowerShell.
+Use a [versão oficial](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.1). O instalador 1.0.1 não tem assinatura digital. Na pasta do download, execute no PowerShell.
 
 ```powershell
-Get-FileHash .\Nicho-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\Nicho-Setup-1.0.1.exe -Algorithm SHA256
 ```
 
-Compare o resultado com o [arquivo de verificação](https://github.com/dev-davidandrade/nicho/releases/download/v1.0.0/SHA256SUMS.txt). Se os valores forem diferentes, não execute o arquivo.
+Compare o resultado com o [arquivo de verificação](https://github.com/dev-davidandrade/nicho/releases/download/v1.0.1/SHA256SUMS.txt). Se os valores forem diferentes, não execute o arquivo.
 
 ## Suporte e uso
 

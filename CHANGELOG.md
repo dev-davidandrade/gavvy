@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## [1.0.1](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.1)
+
+Corrige o globo genérico que podia aparecer no lugar do ícone de um jogo.
+
+- O Nicho lê o ícone local indicado no atalho `.url`.
+- Se a unidade ainda estiver indisponível, o Nicho tenta novamente quando o Windows anuncia a chegada de um dispositivo ou após 30 segundos.
+- As tentativas em segundo plano se limitam aos ícones pendentes e param assim que todos são carregados.
+
 ## [1.0.0](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.0)
 
 Primeira distribuição pública do Nicho para Windows x64.

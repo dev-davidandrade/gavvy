@@ -1,6 +1,6 @@
-# Manual do Nicho 1.0.0
+# Manual do Nicho 1.0.1
 
-[Voltar ao início](README.md) · [Baixar o instalador](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.0)
+[Voltar ao início](README.md) · [Baixar o instalador](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.1)
 
 ## Instalar ou atualizar
 
