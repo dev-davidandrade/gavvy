@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## [1.0.2](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.2)
+
+**Novo recurso — abertura por clique.** Em **Personalizar → Interação**, escolha **Somente clique no título**. Clique uma vez para abrir e outra para fechar. A gaveta permanece aberta enquanto você usa outros aplicativos.
+
+A atualização preserva as preferências existentes. O seletor reúne também as opções **Ao passar o mouse** e **Sempre aberta**.
+
 ## [1.0.1](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.1)
 
 Corrige o globo genérico que podia aparecer no lugar do ícone de um jogo.
