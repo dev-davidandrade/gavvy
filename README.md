@@ -1,49 +1,144 @@
+<div align="center">
+
+![Nicho — Seu desktop, do seu jeito. Duas gavetas sobre um fundo azul, uma aberta e outra recolhida.](imagens/banner.png)
+
 # Nicho
 
-**Organize os atalhos da área de trabalho do Windows em gavetas.** Abra cada uma com um clique no título, passe o mouse sobre ela ou deixe seus atalhos sempre à vista.
+**Organizar atalhos, arquivos e pastas em gavetas na área de trabalho do Windows.**
 
-[**Baixar o Nicho 1.0.3 para Windows x64**](https://github.com/dev-davidandrade/nicho/releases/download/v1.0.3/Nicho-Setup-1.0.3.exe) · [Verificar o download](#verificar-o-download) · [Manual](MANUAL.md) · [Histórico](CHANGELOG.md)
+![Versão 1.1.0](https://img.shields.io/badge/versão-1.1.0-829FFF?style=flat-square)
+![Windows 10 e 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4264B8?style=flat-square)
+![Arquitetura x64](https://img.shields.io/badge/arquitetura-x64-474E63?style=flat-square)
+![Gratuito](https://img.shields.io/badge/Gratuito-238566?style=flat-square)
 
-| Gaveta recolhida | Gaveta aberta |
-| :--- | :--- |
-| ![Barra recolhida da gaveta Ferramentas](imagens/recolhida.png) | ![Gaveta aberta com quatro atalhos de exemplo](imagens/aberta.png) |
+**[Baixar o instalador para Windows x64](https://github.com/dev-davidandrade/nicho/releases/download/v1.1.0/Nicho-Setup-1.1.0.exe)** · [Manual](MANUAL.md) · [Histórico](CHANGELOG.md) · [Relatar um problema](https://github.com/dev-davidandrade/nicho/issues/new)
 
-## Primeiros passos
+</div>
 
-1. Execute o instalador e escolha a pasta. O destino padrão é `C:\ProgramData\Nicho`.
-2. Arraste seus atalhos para a primeira gaveta. Use o botão **+** para escolher arquivos.
-3. Abra **… → Personalizar** para escolher o título, a cor e a direção de abertura.
-4. Para criar outra gaveta, clique com o botão direito em um espaço vazio do desktop e selecione **Nova caixa do Nicho**. No Windows 11, a opção pode estar em **Mostrar mais opções**.
+## Conhecer o Nicho
 
-## Do seu jeito
+Deixe seus jogos em uma gaveta, as ferramentas de trabalho em outra e os projetos do dia sempre à vista. Quando uma gaveta se recolhe, só a barra de título ocupa espaço. Você escolhe a posição, a aparência e como abrir cada uma.
 
-- Em **Personalizar → Interação**, escolha como abrir e fechar cada gaveta.
-- Escolha a posição do título e a opacidade do fundo e do texto separadamente.
-- Arraste os ícones para reorganizar a fila. Arraste as bordas para redimensionar.
-- Ajuste a duração das animações ou desative-as.
-- Copie a aparência e o comportamento de uma gaveta para as demais com confirmação.
+![Demonstração do Nicho. O ponteiro abre a gaveta Ferramentas, arrasta Arquivos para a terceira posição e sai da gaveta, que se recolhe.](imagens/gavetas.gif)
+
+| Modo de interação | Como funciona |
+| --- | --- |
+| **Ao passar o mouse** | A gaveta abre com a aproximação do ponteiro e fecha após o tempo de espera escolhido. |
+| **Ao clicar no título** | Um clique abre e o próximo fecha. A gaveta permanece aberta quando o ponteiro sai. |
+| **Manter aberta** | Os atalhos ficam sempre visíveis. |
+
+## Instalar ou atualizar
+
+1. Baixar **[Nicho-Setup-1.1.0.exe](https://github.com/dev-davidandrade/nicho/releases/download/v1.1.0/Nicho-Setup-1.1.0.exe)** e [verificar o download](#verificar-o-download).
+2. Fechar o Nicho pelo ícone perto do relógio, se já estiver em execução.
+3. Executar o instalador, escolher a pasta e definir as integrações com o Windows.
+4. Abrir **Gavetas → Criar gaveta** e arrastar os atalhos para dentro dela.
+
+> [!IMPORTANT]
+> **Para quem usa a 1.0.3 ou anterior**, instalar a 1.1.0 manualmente na mesma pasta. A partir daí, o próprio Nicho pode procurar atualizações. Os arquivos `Nicho.exe` e `Nicho.update` da [release](https://github.com/dev-davidandrade/nicho/releases/tag/v1.1.0) são destinados ao atualizador. Para instalar, usar o arquivo **Nicho-Setup-1.1.0.exe**.
+
+**Requisitos** — Windows 10 ou 11 x64 com .NET Framework 4.x compatível. O uso das gavetas funciona offline.
+
+## Central do Nicho
+
+Um clique no ícone do Nicho perto do relógio abre a central. Em **Gavetas**, clicar no nome para personalizar, no símbolo colorido para trocar o ícone, no olho para controlar a visibilidade e no cadeado para travar a posição e o tamanho.
+
+![Central do Nicho no tema escuro com três gavetas de exemplo, controles individuais e ações rápidas.](imagens/central.png)
+
+| Seção | O que fazer |
+| --- | --- |
+| **Início** | Escolher o tema, definir um estilo para as próximas gavetas e configurar a verificação automática. |
+| **Gavetas** | Criar, renomear, personalizar, localizar, ocultar e travar gavetas. |
+| **Geral** | Configurar a inicialização com o Windows e a ação do clique na bandeja. |
+| **Atualizações** | Verificar se há uma nova versão e consultar as novidades antes de instalar. |
+| **Recuperação** | Consultar o histórico local e restaurar uma versão anterior. |
+| **Sobre** | Abrir o manual, o repositório e os termos de uso. |
+
+<details>
+<summary>Ver a central no tema claro</summary>
+
+![Gavetas da central no tema claro](imagens/central-claro.png)
+
+</details>
+
+<details>
+<summary>Ver as preferências da tela Início</summary>
+
+![Opções de tema, estilo das novas gavetas e verificação de atualizações](imagens/inicio.png)
+
+</details>
+
+## Personalizar as gavetas
+
+- **Organização** — arrastar os ícones para mudar a ordem, ajustar as bordas e travar o tamanho e a posição.
+- **Aparência** — escolher a cor, arredondar os cantos e ajustar separadamente a transparência do título e do fundo.
+- **Movimento** — posicionar o título no topo ou na lateral, escolher a direção de abertura e controlar a duração da animação.
+- **Estilos** — copiar as preferências para todas as gavetas ou usar uma delas como modelo para as próximas.
+- **Monitores** — manter as posições salvas ao desconectar uma tela ou mudar a resolução. Quando o espaço volta a ficar disponível, as gavetas retornam ao lugar.
 
 <details>
 <summary>Ver o painel de personalização</summary>
 
-![Opções de personalização do Nicho](imagens/personalizar.png)
+![Controles de aparência, abertura e interação de uma gaveta](imagens/personalizar.png)
 
 </details>
 
-## Verificar o download
+## Atualizações e recuperação
 
-Use a [versão oficial](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.3). O instalador 1.0.3 não tem assinatura digital. Na pasta do download, execute no PowerShell.
+Por padrão, o Nicho consulta o GitHub a cada 30 dias. É possível desativar a consulta em **Início** ou escolher **Verificar agora** em **Atualizações**. Quando há uma nova versão, as opções são **Atualizar agora**, **Lembrar depois** ou **Ignorar versão**.
+
+Antes da troca, o Nicho guarda uma cópia local do aplicativo, das configurações e dos atalhos internos. O histórico mantém até três versões anteriores. Se a nova versão falhar ao iniciar, o recuperador tenta voltar à anterior.
+
+Se o aplicativo não abrir, procurar **Recuperar Nicho** no menu Iniciar. O [manual de recuperação](MANUAL.md#atualizações-e-recuperação) explica como manter as gavetas atuais ou recuperar o layout da época do backup.
+
+## Segurança e privacidade
+
+O Nicho funciona sem cadastro, anúncios ou telemetria. As gavetas e os atalhos ficam no computador. A consulta de atualizações se conecta ao GitHub sem enviar o perfil do usuário ou a lista de atalhos.
+
+O atualizador verifica a assinatura **RSA de 3072 bits** do manifesto e compara o **SHA-256** do executável com o valor assinado antes de instalar.
+
+### Verificar o download
+
+O instalador inicial ainda não tem assinatura Authenticode. O Windows pode exibir um aviso. Para conferir a integridade do arquivo, abrir o PowerShell na pasta do download e executar o comando abaixo.
 
 ```powershell
-Get-FileHash .\Nicho-Setup-1.0.3.exe -Algorithm SHA256
+Get-FileHash .\Nicho-Setup-1.1.0.exe -Algorithm SHA256
 ```
 
-Compare o resultado com o [arquivo de verificação](https://github.com/dev-davidandrade/nicho/releases/download/v1.0.3/SHA256SUMS.txt). Se os valores forem diferentes, não execute o arquivo.
+Comparar o resultado com a linha de `Nicho-Setup-1.1.0.exe` no [SHA256SUMS.txt da versão 1.1.0](https://github.com/dev-davidandrade/nicho/releases/download/v1.1.0/SHA256SUMS.txt). Se os valores forem diferentes, não executar o arquivo.
 
-## Suporte e uso
+## Armazenamento local
 
-Testado em Windows 11 x64. [Relate um problema ou sugira uma melhoria](https://github.com/dev-davidandrade/nicho/issues/new). Ao enviar uma captura, oculte nomes pessoais e caminhos privados.
+| Pasta padrão | Conteúdo |
+| --- | --- |
+| `%PROGRAMDATA%\Nicho` | Aplicativo e recuperador. |
+| `%LOCALAPPDATA%\Nicho` | Gavetas e preferências da central. |
+| `%LOCALAPPDATA%\Nicho\Atalhos` | Cópias internas dos atalhos. |
+| `%LOCALAPPDATA%\Nicho\Backups` | Cópias de segurança de configurações. |
+| `%LOCALAPPDATA%\Nicho\Atualizacoes` | Histórico local e dados de recuperação. |
 
-**David Daniel** · [@dev-davidandrade](https://github.com/dev-davidandrade)
+O Nicho copia os atalhos `.lnk` e `.url`. Depois de confirmar que eles abrem pela gaveta, é possível remover os atalhos originais do desktop. Os programas, arquivos e pastas de destino precisam permanecer acessíveis.
 
-Software gratuito de código fechado para uso pessoal e profissional. A revenda e a distribuição de versões modificadas sem autorização são proibidas. Consulte os [termos de uso](LICENSE.txt).
+## Novidades da 1.1.0
+
+Esta versão apresenta a central com temas claro, escuro e do sistema, os controles de visibilidade e trava por gaveta, a verificação de atualizações assinadas e a recuperação local. [Consultar o histórico completo](CHANGELOG.md).
+
+## Suporte e licença
+
+Para [relatar um problema](https://github.com/dev-davidandrade/nicho/issues/new), incluir as versões do Nicho e do Windows e os passos para reproduzir o erro. Ocultar dados pessoais e caminhos privados nas capturas de tela.
+
+O Nicho é gratuito para uso pessoal e profissional e tem código fechado. A revenda, o sublicenciamento e a distribuição de versões modificadas sem autorização são proibidos. [Ler os termos de uso](LICENSE.txt).
+
+---
+
+<div align="center">
+
+Desenvolvido por **[David Daniel](https://www.linkedin.com/in/daviddaniel-andrade/)**
+
+[GitHub de David Daniel](https://github.com/dev-davidandrade)
+
+Se o Nicho ajudou a organizar seu desktop, considere deixar uma estrela no repositório. ⭐
+
+© 2026 David Daniel. Todos os direitos reservados.
+
+</div>

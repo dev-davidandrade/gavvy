@@ -1,56 +1,81 @@
-# Manual do Nicho 1.0.3
+# Manual do Nicho 1.1.0
 
-[Voltar ao início](README.md) · [Baixar o instalador](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.3)
+[Voltar ao início](README.md) · [Baixar o instalador](https://github.com/dev-davidandrade/nicho/releases/download/v1.1.0/Nicho-Setup-1.1.0.exe)
 
 ## Instalar ou atualizar
 
-Feche o Nicho pelo ícone ao lado do relógio antes de instalar. Escolha uma pasta nova na primeira instalação. O instalador oferece integração com o menu do desktop e inicialização automática. As preferências são individuais por usuário do Windows.
+1. Baixar o arquivo **Nicho-Setup-1.1.0.exe** e [verificar o SHA-256](README.md#verificar-o-download).
+2. Se o Nicho estiver aberto, clicar com o botão direito no ícone perto do relógio e selecionar **Sair**.
+3. Executar o instalador. Na primeira instalação, escolher uma pasta nova. Para atualizar uma instalação anterior, manter a mesma pasta.
+4. Escolher se deseja inicializar com o Windows e adicionar **Criar gaveta do Nicho** ao menu da área de trabalho.
 
-Para atualizar, instale sobre a versão anterior na mesma pasta. Para mudar o destino, desinstale mantendo os dados e escolha a nova pasta na reinstalação. Se estiver migrando da versão avulsa, mantenha os atalhos antigos acessíveis até verificar as gavetas na primeira abertura.
+A migração da versão 1.0.3 ou anterior é manual. Para mudar o destino de uma instalação existente, desinstalar mantendo os dados e escolher a nova pasta ao reinstalar. Ao migrar da versão avulsa, manter os atalhos antigos acessíveis até verificar as gavetas na primeira abertura.
+
+## Abrir a central
+
+Por padrão, clicar no ícone do Nicho na bandeja do Windows abre a central. Fechar a janela mantém as gavetas disponíveis. Para mudar a ação do clique, abrir **Geral → Ao clicar no item da bandeja** e escolher **Abrir central**, **Mostrar todas** ou **Criar gaveta**. O botão direito sempre oferece **Abrir Nicho**.
+
+Em **Início**, escolher entre os temas **Escuro**, **Claro** e **Sistema**. Em **Estilo das novas gavetas**, selecionar uma gaveta para copiar sua aparência e seu comportamento. A marca de seleção identifica o modelo. Para voltar à configuração inicial, selecionar **Padrão do Nicho**.
 
 ## Usar as gavetas
 
 | Ação | Como fazer |
 | --- | --- |
-| Criar uma gaveta | Dê dois cliques no ícone do Nicho perto do relógio ou escolha **Nova caixa** em uma gaveta. |
-| Adicionar itens | Arraste pastas, arquivos e atalhos para dentro ou use **+**. |
-| Abrir um item | Dê dois cliques no ícone. |
-| Mudar a ordem | Arraste um ícone dentro da gaveta e solte na marca de inserção. |
-| Ver itens que não cabem | Use a roda do mouse sobre os ícones. |
-| Mover ou redimensionar | Destrave a posição no menu. Arraste o título para mover ou uma borda para redimensionar. |
-| Retirar um item | Clique com o botão direito no ícone e escolha **Remover da caixa**. O arquivo de origem é mantido. |
-| Recuperar gavetas fora da tela | Clique com o botão direito no ícone perto do relógio e selecione **Trazer caixas ao monitor principal**. |
+| Criar uma gaveta | Abrir **Gavetas → Criar gaveta** ou escolher **Criar gaveta do Nicho** no menu de contexto do desktop. No Windows 11, procurar também em **Mostrar mais opções**. |
+| Personalizar e renomear | Clicar no nome na central ou escolher **… → Personalizar** na gaveta. |
+| Trocar o ícone na central | Clicar no símbolo colorido ao lado do nome da gaveta. |
+| Ocultar ou mostrar | Usar o olho na central. Para exibir todas de uma vez, escolher **Mostrar todas**. |
+| Localizar | Na central, abrir o menu **…** da gaveta e escolher **Localizar na área de trabalho**. |
+| Adicionar itens | Arrastar pastas, arquivos e atalhos para dentro da gaveta ou usar **+**. |
+| Abrir um item | Clicar duas vezes no ícone do atalho. |
+| Mudar a ordem | Arrastar um ícone e soltar na marca de inserção. |
+| Ver itens que não cabem | Usar a roda do mouse sobre os ícones. |
+| Mover ou redimensionar | Destravar no cadeado, arrastar o título para mover ou uma borda para redimensionar. |
+| Retirar um item | Clicar com o botão direito no ícone e escolher **Remover da caixa**. O arquivo de origem é mantido. |
+| Recuperar gavetas fora da tela | Clicar com o botão direito no ícone da bandeja e selecionar **Trazer caixas ao monitor principal**. Essa ação salva novas posições. |
 
 ## Trocar de monitor ou resolução
 
-Se uma gaveta ficar fora da tela, o Nicho ajusta a posição temporariamente. Quando a área de trabalho original volta, a gaveta retorna ao lugar salvo. Isso também funciona se você iniciar o Windows com apenas um dos monitores conectados.
+Se uma gaveta ficar fora da tela, o Nicho ajusta a posição temporariamente. Quando a área de trabalho original volta, a gaveta retorna ao lugar salvo. Isso também funciona ao iniciar o Windows com apenas um dos monitores conectados.
 
-Para manter o layout anterior, aguarde o ajuste automático. Arrastar uma gaveta salva a nova posição. O comando **Trazer caixas ao monitor principal** substitui as posições salvas de todas as gavetas.
+Para manter o layout anterior, aguardar o ajuste automático. Arrastar uma gaveta salva a nova posição. O comando **Trazer caixas ao monitor principal** substitui as posições salvas de todas as gavetas.
 
 ## Abrir e fechar
 
-Em **… → Personalizar → Interação**, escolha uma opção e clique em **Salvar alterações**.
+Em **… → Personalizar → Interação**, escolher uma opção e clicar em **Salvar alterações**.
 
 | Modo | Comportamento |
 | --- | --- |
 | Ao passar o mouse | A gaveta abre quando o ponteiro entra e se recolhe após a espera definida em **Tempo para fechar**. |
-| Somente clique no título | Um clique abre e o próximo fecha. Sair com o mouse ou clicar em outro lugar mantém a gaveta aberta. |
-| Sempre aberta | Os atalhos continuam à vista. |
+| Ao clicar no título | Um clique abre e o próximo fecha. Sair com o mouse ou clicar em outro lugar mantém a gaveta aberta. |
+| Manter aberta | Os atalhos continuam à vista. |
 
-No modo por clique, a gaveta inicia recolhida. Mantenha o título ou o fundo visível em repouso para localizar a barra. Você pode clicar no título mesmo com a posição travada. Se a gaveta estiver destravada, arrastar o título move a caixa sem abrir ou fechar.
+No modo por clique, a gaveta inicia recolhida. Manter o título ou o fundo visível em repouso ajuda a localizar a barra. A trava de posição permite clicar no título. Quando a gaveta está destravada, arrastar o título move a caixa sem alterar a abertura.
 
 ## Personalizar
 
-Em **… → Personalizar**, escolha o título e a cor. A opção **Abertura** controla a ordem da expansão. **Título** controla se o texto fica no topo ou na lateral. Use **Abrir à esquerda** e **Abrir para cima** perto das bordas da tela.
+Em **… → Personalizar**, escolher o título, a cor e a direção de abertura. A opção **Abertura** controla a ordem da expansão. **Título** define a posição no topo ou na lateral. Usar **Abrir à esquerda** e **Abrir para cima** perto das bordas da tela.
 
-O tempo para fechar é a espera depois que o mouse sai da gaveta. A duração da animação é o tempo que ela leva para abrir ou fechar. Os botões aparecem depois da abertura. No modo **Ao passar o mouse**, se o fundo e o título ficarem invisíveis, use **Mostrar caixas por 5 segundos** no menu perto do relógio.
+O tempo para fechar é a espera depois que o mouse sai da gaveta. A duração da animação controla a velocidade de abertura e fechamento. Os botões aparecem depois da abertura. Se o fundo e o título estiverem transparentes, abrir a central e clicar no nome da gaveta para ajustar a opacidade.
 
 **Salvar alterações** afeta a gaveta atual. **Aplicar a todas as caixas** pede confirmação e também copia a trava de posição e tamanho. Nomes, atalhos e ordem são mantidos. Uma gaveta muito estreita pode ser alargada para acomodar os ícones.
 
+## Atualizações e recuperação
+
+- **Início → Verificar a cada 30 dias** começa ativado. Se o Nicho estiver fechado no dia previsto, a consulta fica para a próxima abertura.
+- **Atualizações → Verificar agora** consulta o GitHub mesmo quando a verificação automática está desligada. O Nicho não envia as gavetas ou a lista de atalhos.
+- **Lembrar depois** adia o aviso por sete dias. **Ignorar versão** suspende o aviso até sair uma versão mais recente. A verificação manual continua disponível.
+- **Atualizar agora** baixa o executável, confere o conteúdo com o manifesto assinado e reinicia o aplicativo. O instalador inicial continua sem assinatura Authenticode.
+- **Recuperação → Ver histórico e restaurar** oferece até três versões anteriores guardadas pelas atualizações internas. Escolher **Manter gavetas** para conservar o layout atual ou **Usar backup** para recuperar também o perfil da época e repor cópias de atalhos ausentes.
+
+Se a atualização for interrompida, abrir o Nicho novamente. Caso ele não abra, procurar **Recuperar Nicho** no menu Iniciar. Uma restauração para uma versão anterior suspende o aviso automático da versão descartada. Após fechamentos inesperados repetidos, o aplicativo oferece acesso à recuperação.
+
+As cópias ficam em `%LOCALAPPDATA%\Nicho\Atualizacoes`. A primeira cópia é criada na primeira atualização pelo aplicativo. A versão 1.0.3 não entra no histórico automaticamente. Os arquivos e programas de destino dos atalhos não fazem parte do backup.
+
 ## Dados e desinstalação
 
-O Nicho armazena as configurações em `%LOCALAPPDATA%\Nicho\caixas.xml`. Os atalhos `.lnk` e `.url` são copiados para a subpasta `Atalhos`. Outros arquivos e pastas continuam vinculados ao caminho original. Mover ou remover um programa de destino pode invalidar o atalho.
+O Nicho armazena as gavetas em `%LOCALAPPDATA%\Nicho\caixas.xml` e as preferências da central em `central.xml` na mesma pasta. Os atalhos `.lnk` e `.url` são copiados para a subpasta `Atalhos`. Outros arquivos e pastas continuam vinculados ao caminho original. Mover ou remover um programa de destino pode invalidar o atalho.
 
-Para fazer backup, feche o aplicativo e copie toda a pasta `%LOCALAPPDATA%\Nicho`. Não publique esse backup, pois ele pode conter caminhos pessoais.
+Para fazer backup, fechar o aplicativo e copiar toda a pasta `%LOCALAPPDATA%\Nicho`. Guardar essa pasta em local privado, pois ela pode conter dados pessoais.
 
-Para remover o aplicativo, use **Configurações → Aplicativos → Aplicativos instalados → Nicho → Desinstalar**. Escolha manter os dados se pretende reinstalar.
+Para remover o aplicativo, usar **Configurações → Aplicativos → Aplicativos instalados → Nicho → Desinstalar**. Para reinstalar depois, escolher manter os dados.

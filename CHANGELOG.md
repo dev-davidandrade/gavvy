@@ -1,5 +1,17 @@
 # Histórico de versões
 
+## [1.1.0](https://github.com/dev-davidandrade/nicho/releases/tag/v1.1.0)
+
+A central do Nicho reúne as gavetas, os temas claro e escuro, a inicialização com o Windows e as preferências de atualização. Por padrão, um clique no ícone da bandeja abre a central. Para criar uma gaveta, usar **Gavetas → Criar gaveta** ou o menu de contexto da área de trabalho.
+
+- Escolher um estilo padrão para novas gavetas e um ícone colorido para cada uma.
+- Ocultar, localizar e travar gavetas pela central.
+- Procurar atualizações a cada 30 dias ou verificar manualmente. O usuário decide quando instalar.
+- Verificar a assinatura do manifesto e a integridade do executável antes da atualização.
+- Restaurar até três versões anteriores pelo histórico local. Se o aplicativo não abrir, usar **Recuperar Nicho** no menu Iniciar.
+
+Para migrar da versão 1.0.3 ou anterior, instalar a 1.1.0 manualmente na mesma pasta. [Consultar o manual](MANUAL.md).
+
 ## [1.0.3](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.3)
 
 Corrige a perda das posições salvas ao iniciar o Windows com um monitor desconectado ou mudar a resolução. O Nicho reposiciona temporariamente as gavetas que ficam fora da tela e as restaura quando a área de trabalho original volta.
