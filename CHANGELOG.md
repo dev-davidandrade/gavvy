@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## [1.0.3](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.3)
+
+Corrige a perda das posições salvas ao iniciar o Windows com um monitor desconectado ou mudar a resolução. O Nicho reposiciona temporariamente as gavetas que ficam fora da tela e as restaura quando a área de trabalho original volta.
+
 ## [1.0.2](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.2)
 
 **Novo recurso — abertura por clique.** Em **Personalizar → Interação**, escolha **Somente clique no título**. Clique uma vez para abrir e outra para fechar. A gaveta permanece aberta enquanto você usa outros aplicativos.

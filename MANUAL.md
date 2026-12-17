@@ -1,6 +1,6 @@
-# Manual do Nicho 1.0.2
+# Manual do Nicho 1.0.3
 
-[Voltar ao início](README.md) · [Baixar o instalador](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.2)
+[Voltar ao início](README.md) · [Baixar o instalador](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.3)
 
 ## Instalar ou atualizar
 
@@ -20,6 +20,12 @@ Para atualizar, instale sobre a versão anterior na mesma pasta. Para mudar o de
 | Mover ou redimensionar | Destrave a posição no menu. Arraste o título para mover ou uma borda para redimensionar. |
 | Retirar um item | Clique com o botão direito no ícone e escolha **Remover da caixa**. O arquivo de origem é mantido. |
 | Recuperar gavetas fora da tela | Clique com o botão direito no ícone perto do relógio e selecione **Trazer caixas ao monitor principal**. |
+
+## Trocar de monitor ou resolução
+
+Se uma gaveta ficar fora da tela, o Nicho ajusta a posição temporariamente. Quando a área de trabalho original volta, a gaveta retorna ao lugar salvo. Isso também funciona se você iniciar o Windows com apenas um dos monitores conectados.
+
+Para manter o layout anterior, aguarde o ajuste automático. Arrastar uma gaveta salva a nova posição. O comando **Trazer caixas ao monitor principal** substitui as posições salvas de todas as gavetas.
 
 ## Abrir e fechar
 
