@@ -1,25 +1,25 @@
 <div align="center">
 
-![Nicho — Seu desktop, do seu jeito. Duas gavetas sobre um fundo azul, uma aberta e outra recolhida.](imagens/banner.png)
+![Gavvy — Seu desktop, do seu jeito. Duas gavetas sobre um fundo azul, uma aberta e outra recolhida.](imagens/banner.png)
 
-# Nicho
+# Gavvy
 
 **Organizar atalhos, arquivos e pastas em gavetas na área de trabalho do Windows.**
 
-![Versão 1.1.0](https://img.shields.io/badge/versão-1.1.0-829FFF?style=flat-square)
+![Versão 1.2.0](https://img.shields.io/badge/versão-1.2.0-829FFF?style=flat-square)
 ![Windows 10 e 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4264B8?style=flat-square)
 ![Arquitetura x64](https://img.shields.io/badge/arquitetura-x64-474E63?style=flat-square)
 ![Gratuito](https://img.shields.io/badge/Gratuito-238566?style=flat-square)
 
-**[Baixar o instalador para Windows x64](https://github.com/dev-davidandrade/nicho/releases/download/v1.1.0/Nicho-Setup-1.1.0.exe)** · [Manual](MANUAL.md) · [Histórico](CHANGELOG.md) · [Relatar um problema](https://github.com/dev-davidandrade/nicho/issues/new)
+**[Baixar o instalador para Windows x64](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.0/Gavvy-Setup-1.2.0.exe)** · [Manual](MANUAL.md) · [Histórico](CHANGELOG.md) · [Relatar um problema](https://github.com/dev-davidandrade/gavvy/issues/new)
 
 </div>
 
-## Conhecer o Nicho
+## Conhecer o Gavvy
 
 Deixe seus jogos em uma gaveta, as ferramentas de trabalho em outra e os projetos do dia sempre à vista. Quando uma gaveta se recolhe, só a barra de título ocupa espaço. Você escolhe a posição, a aparência e como abrir cada uma.
 
-![Demonstração do Nicho. O ponteiro abre a gaveta Ferramentas, arrasta Arquivos para a terceira posição e sai da gaveta, que se recolhe.](imagens/gavetas.gif)
+![Demonstração do Gavvy. O ponteiro abre a gaveta Ferramentas, arrasta Arquivos para a terceira posição e sai da gaveta, que se recolhe.](imagens/gavetas.gif)
 
 | Modo de interação | Como funciona |
 | --- | --- |
@@ -29,21 +29,21 @@ Deixe seus jogos em uma gaveta, as ferramentas de trabalho em outra e os projeto
 
 ## Instalar ou atualizar
 
-1. Baixar **[Nicho-Setup-1.1.0.exe](https://github.com/dev-davidandrade/nicho/releases/download/v1.1.0/Nicho-Setup-1.1.0.exe)** e [verificar o download](#verificar-o-download).
-2. Fechar o Nicho pelo ícone perto do relógio, se já estiver em execução.
+1. Baixar **[Gavvy-Setup-1.2.0.exe](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.0/Gavvy-Setup-1.2.0.exe)** e [verificar o download](#verificar-o-download).
+2. Fechar o Gavvy ou a versão anterior pelo ícone perto do relógio, se já estiver em execução.
 3. Executar o instalador, escolher a pasta e definir as integrações com o Windows.
 4. Abrir **Gavetas → Criar gaveta** e arrastar os atalhos para dentro dela.
 
 > [!IMPORTANT]
-> **Para quem usa a 1.0.3 ou anterior**, instalar a 1.1.0 manualmente na mesma pasta. A partir daí, o próprio Nicho pode procurar atualizações. Os arquivos `Nicho.exe` e `Nicho.update` da [release](https://github.com/dev-davidandrade/nicho/releases/tag/v1.1.0) são destinados ao atualizador. Para instalar, usar o arquivo **Nicho-Setup-1.1.0.exe**.
+> **Já usava o Nicho de David Daniel?** Fechar o aplicativo antigo e instalar o Gavvy em uma pasta nova. Na primeira abertura, o Gavvy importa as gavetas, as preferências e os atalhos disponíveis. Conferir tudo antes de desinstalar a versão antiga e escolher manter os dados. A troca de nome exige o instalador completo. [Ver instruções](MANUAL.md#instalar-ou-atualizar).
 
 **Requisitos** — Windows 10 ou 11 x64 com .NET Framework 4.x compatível. O uso das gavetas funciona offline.
 
-## Central do Nicho
+## Central do Gavvy
 
-Um clique no ícone do Nicho perto do relógio abre a central. Em **Gavetas**, clicar no nome para personalizar, no símbolo colorido para trocar o ícone, no olho para controlar a visibilidade e no cadeado para travar a posição e o tamanho.
+Um clique no ícone do Gavvy perto do relógio abre a central. Em **Gavetas**, clicar no nome para personalizar, no símbolo colorido para trocar o ícone, no olho para controlar a visibilidade e no cadeado para travar a posição e o tamanho.
 
-![Central do Nicho no tema escuro com três gavetas de exemplo, controles individuais e ações rápidas.](imagens/central.png)
+![Central do Gavvy no tema escuro com três gavetas de exemplo, controles individuais e ações rápidas.](imagens/central.png)
 
 | Seção | O que fazer |
 | --- | --- |
@@ -85,15 +85,15 @@ Um clique no ícone do Nicho perto do relógio abre a central. Em **Gavetas**, c
 
 ## Atualizações e recuperação
 
-Por padrão, o Nicho consulta o GitHub a cada 30 dias. É possível desativar a consulta em **Início** ou escolher **Verificar agora** em **Atualizações**. Quando há uma nova versão, as opções são **Atualizar agora**, **Lembrar depois** ou **Ignorar versão**.
+Por padrão, o Gavvy consulta o GitHub a cada 30 dias. É possível desativar a consulta em **Início** ou escolher **Verificar agora** em **Atualizações**. Quando há uma nova versão, as opções são **Atualizar agora**, **Lembrar depois** ou **Ignorar versão**.
 
-Antes da troca, o Nicho guarda uma cópia local do aplicativo, das configurações e dos atalhos internos. O histórico mantém até três versões anteriores. Se a nova versão falhar ao iniciar, o recuperador tenta voltar à anterior.
+Antes da troca, o Gavvy guarda uma cópia local do aplicativo, das configurações e dos atalhos internos. O histórico mantém até três versões anteriores. Se a nova versão falhar ao iniciar, o recuperador tenta voltar à anterior.
 
-Se o aplicativo não abrir, procurar **Recuperar Nicho** no menu Iniciar. O [manual de recuperação](MANUAL.md#atualizações-e-recuperação) explica como manter as gavetas atuais ou recuperar o layout da época do backup.
+Se o aplicativo não abrir, procurar **Recuperar Gavvy** no menu Iniciar. O [manual de recuperação](MANUAL.md#atualizações-e-recuperação) explica como manter as gavetas atuais ou recuperar o layout da época do backup.
 
 ## Segurança e privacidade
 
-O Nicho funciona sem cadastro, anúncios ou telemetria. As gavetas e os atalhos ficam no computador. A consulta de atualizações se conecta ao GitHub sem enviar o perfil do usuário ou a lista de atalhos.
+O Gavvy funciona sem cadastro, anúncios ou telemetria. As gavetas e os atalhos ficam no computador. A consulta de atualizações se conecta ao GitHub sem enviar o perfil do usuário ou a lista de atalhos.
 
 O atualizador verifica a assinatura **RSA de 3072 bits** do manifesto e compara o **SHA-256** do executável com o valor assinado antes de instalar.
 
@@ -102,32 +102,32 @@ O atualizador verifica a assinatura **RSA de 3072 bits** do manifesto e compara 
 O instalador inicial ainda não tem assinatura Authenticode. O Windows pode exibir um aviso. Para conferir a integridade do arquivo, abrir o PowerShell na pasta do download e executar o comando abaixo.
 
 ```powershell
-Get-FileHash .\Nicho-Setup-1.1.0.exe -Algorithm SHA256
+Get-FileHash .\Gavvy-Setup-1.2.0.exe -Algorithm SHA256
 ```
 
-Comparar o resultado com a linha de `Nicho-Setup-1.1.0.exe` no [SHA256SUMS.txt da versão 1.1.0](https://github.com/dev-davidandrade/nicho/releases/download/v1.1.0/SHA256SUMS.txt). Se os valores forem diferentes, não executar o arquivo.
+Comparar o resultado com a linha de `Gavvy-Setup-1.2.0.exe` no [SHA256SUMS.txt da versão 1.2.0](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.0/SHA256SUMS.txt). Se os valores forem diferentes, não executar o arquivo.
 
 ## Armazenamento local
 
 | Pasta padrão | Conteúdo |
 | --- | --- |
-| `%PROGRAMDATA%\Nicho` | Aplicativo e recuperador. |
-| `%LOCALAPPDATA%\Nicho` | Gavetas e preferências da central. |
-| `%LOCALAPPDATA%\Nicho\Atalhos` | Cópias internas dos atalhos. |
-| `%LOCALAPPDATA%\Nicho\Backups` | Cópias de segurança de configurações. |
-| `%LOCALAPPDATA%\Nicho\Atualizacoes` | Histórico local e dados de recuperação. |
+| `%PROGRAMDATA%\Gavvy` | Aplicativo e recuperador. |
+| `%LOCALAPPDATA%\Gavvy` | Gavetas e preferências da central. |
+| `%LOCALAPPDATA%\Gavvy\Atalhos` | Cópias internas dos atalhos. |
+| `%LOCALAPPDATA%\Gavvy\Backups` | Cópias de segurança de configurações. |
+| `%LOCALAPPDATA%\Gavvy\Atualizacoes` | Histórico local e dados de recuperação. |
 
-O Nicho copia os atalhos `.lnk` e `.url`. Depois de confirmar que eles abrem pela gaveta, é possível remover os atalhos originais do desktop. Os programas, arquivos e pastas de destino precisam permanecer acessíveis.
+O Gavvy copia os atalhos `.lnk` e `.url`. Depois de confirmar que eles abrem pela gaveta, é possível remover os atalhos originais do desktop. Os programas, arquivos e pastas de destino precisam permanecer acessíveis.
 
-## Novidades da 1.1.0
+## Novidades da 1.2.0
 
-Esta versão apresenta a central com temas claro, escuro e do sistema, os controles de visibilidade e trava por gaveta, a verificação de atualizações assinadas e a recuperação local. [Consultar o histórico completo](CHANGELOG.md).
+Novo nome, ícone e instalador. O Gavvy mantém a organização das gavetas e copia os atalhos disponíveis para um perfil próprio. [Consultar o histórico completo](CHANGELOG.md).
 
 ## Suporte e licença
 
-Para [relatar um problema](https://github.com/dev-davidandrade/nicho/issues/new), incluir as versões do Nicho e do Windows e os passos para reproduzir o erro. Ocultar dados pessoais e caminhos privados nas capturas de tela.
+Para [relatar um problema](https://github.com/dev-davidandrade/gavvy/issues/new), incluir as versões do Gavvy e do Windows e os passos para reproduzir o erro. Ocultar dados pessoais e caminhos privados nas capturas de tela.
 
-O Nicho é gratuito para uso pessoal e profissional e tem código fechado. A revenda, o sublicenciamento e a distribuição de versões modificadas sem autorização são proibidos. [Ler os termos de uso](LICENSE.txt).
+O Gavvy é gratuito para uso pessoal e profissional e tem código fechado. A revenda, o sublicenciamento e a distribuição de versões modificadas sem autorização são proibidos. [Ler os termos de uso](LICENSE.txt).
 
 ---
 
@@ -137,7 +137,7 @@ Desenvolvido por **[David Daniel](https://www.linkedin.com/in/daviddaniel-andrad
 
 [GitHub de David Daniel](https://github.com/dev-davidandrade)
 
-Se o Nicho ajudou a organizar seu desktop, considere deixar uma estrela no repositório. ⭐
+Se o Gavvy ajudou a organizar seu desktop, considere deixar uma estrela no repositório. ⭐
 
 © 2026 David Daniel. Todos os direitos reservados.
 

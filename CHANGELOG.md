@@ -1,6 +1,15 @@
 # Histórico de versões
 
-## [1.1.0](https://github.com/dev-davidandrade/nicho/releases/tag/v1.1.0)
+## [1.2.0](https://github.com/dev-davidandrade/gavvy/releases/tag/v1.2.0)
+
+O organizador de David Daniel passa a se chamar **Gavvy**. O aplicativo, a central, o instalador, o menu de contexto e o recuperador receberam o novo nome e ícone.
+
+- Instalar com o pacote completo para importar as gavetas, preferências e atalhos disponíveis do perfil antigo.
+- Manter os dados anteriores e usar um perfil independente para as próximas atualizações.
+
+[Consultar o guia de migração](MANUAL.md#instalar-ou-atualizar).
+
+## [1.1.0](https://github.com/dev-davidandrade/gavvy/releases/tag/v1.1.0)
 
 A central do Nicho reúne as gavetas, os temas claro e escuro, a inicialização com o Windows e as preferências de atualização. Por padrão, um clique no ícone da bandeja abre a central. Para criar uma gaveta, usar **Gavetas → Criar gaveta** ou o menu de contexto da área de trabalho.
 
@@ -12,17 +21,17 @@ A central do Nicho reúne as gavetas, os temas claro e escuro, a inicialização
 
 Para migrar da versão 1.0.3 ou anterior, instalar a 1.1.0 manualmente na mesma pasta. [Consultar o manual](MANUAL.md).
 
-## [1.0.3](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.3)
+## [1.0.3](https://github.com/dev-davidandrade/gavvy/releases/tag/v1.0.3)
 
 Corrige a perda das posições salvas ao iniciar o Windows com um monitor desconectado ou mudar a resolução. O Nicho reposiciona temporariamente as gavetas que ficam fora da tela e as restaura quando a área de trabalho original volta.
 
-## [1.0.2](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.2)
+## [1.0.2](https://github.com/dev-davidandrade/gavvy/releases/tag/v1.0.2)
 
 **Novo recurso — abertura por clique.** Em **Personalizar → Interação**, escolha **Somente clique no título**. Clique uma vez para abrir e outra para fechar. A gaveta permanece aberta enquanto você usa outros aplicativos.
 
 A atualização preserva as preferências existentes. O seletor reúne também as opções **Ao passar o mouse** e **Sempre aberta**.
 
-## [1.0.1](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.1)
+## [1.0.1](https://github.com/dev-davidandrade/gavvy/releases/tag/v1.0.1)
 
 Corrige o globo genérico que podia aparecer no lugar do ícone de atalhos `.url` de sites, aplicativos e jogos.
 
@@ -30,7 +39,7 @@ Corrige o globo genérico que podia aparecer no lugar do ícone de atalhos `.url
 - Se a unidade ainda estiver indisponível, o Nicho tenta novamente quando o Windows anuncia a chegada de um dispositivo ou após 30 segundos.
 - As tentativas em segundo plano se limitam aos ícones pendentes e param assim que todos são carregados.
 
-## [1.0.0](https://github.com/dev-davidandrade/nicho/releases/tag/v1.0.0)
+## [1.0.0](https://github.com/dev-davidandrade/gavvy/releases/tag/v1.0.0)
 
 Primeira distribuição pública do Nicho para Windows x64.
 
