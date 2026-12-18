@@ -1,10 +1,10 @@
-# Manual do Gavvy 1.2.0
+# Manual do Gavvy 1.2.1
 
-[Voltar ao início](README.md) · [Baixar o instalador](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.0/Gavvy-Setup-1.2.0.exe)
+[Voltar ao início](README.md) · [Baixar o instalador](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.1/Gavvy-Setup-1.2.1.exe)
 
 ## Instalar ou atualizar
 
-1. Baixar o arquivo **Gavvy-Setup-1.2.0.exe** e [verificar o SHA-256](README.md#verificar-o-download).
+1. Baixar o arquivo **Gavvy-Setup-1.2.1.exe** e [verificar o SHA-256](README.md#verificar-o-download).
 2. Se o Gavvy estiver aberto, clicar com o botão direito no ícone perto do relógio e selecionar **Sair**.
 3. Executar o instalador. Na primeira instalação, escolher uma pasta nova. Para atualizar uma instalação anterior, manter a mesma pasta.
 4. Escolher se deseja inicializar com o Windows e adicionar **Criar gaveta do Gavvy** ao menu da área de trabalho.

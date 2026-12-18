@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## [1.2.1](https://github.com/dev-davidandrade/gavvy/releases/tag/v1.2.1) — Correções nos menus e nas animações
+
+- Remover a faixa branca atrás dos ícones no tema escuro.
+- Ajustar o contraste do item destacado nos menus de ícones e de ações da central.
+- Corrigir uma diferença ocasional de um pixel no tamanho da gaveta ao terminar a animação.
+
 ## [1.2.0](https://github.com/dev-davidandrade/gavvy/releases/tag/v1.2.0)
 
 O organizador de David Daniel passa a se chamar **Gavvy**. O aplicativo, a central, o instalador, o menu de contexto e o recuperador receberam o novo nome e ícone.

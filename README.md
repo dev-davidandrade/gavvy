@@ -6,12 +6,12 @@
 
 **Organizar atalhos, arquivos e pastas em gavetas na área de trabalho do Windows.**
 
-![Versão 1.2.0](https://img.shields.io/badge/versão-1.2.0-829FFF?style=flat-square)
+![Versão 1.2.1](https://img.shields.io/badge/versão-1.2.1-829FFF?style=flat-square)
 ![Windows 10 e 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4264B8?style=flat-square)
 ![Arquitetura x64](https://img.shields.io/badge/arquitetura-x64-474E63?style=flat-square)
 ![Gratuito](https://img.shields.io/badge/Gratuito-238566?style=flat-square)
 
-**[Baixar o instalador para Windows x64](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.0/Gavvy-Setup-1.2.0.exe)** · [Manual](MANUAL.md) · [Histórico](CHANGELOG.md) · [Relatar um problema](https://github.com/dev-davidandrade/gavvy/issues/new)
+**[Baixar o instalador para Windows x64](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.1/Gavvy-Setup-1.2.1.exe)** · [Manual](MANUAL.md) · [Histórico](CHANGELOG.md) · [Relatar um problema](https://github.com/dev-davidandrade/gavvy/issues/new)
 
 </div>
 
@@ -29,7 +29,9 @@ Deixe seus jogos em uma gaveta, as ferramentas de trabalho em outra e os projeto
 
 ## Instalar ou atualizar
 
-1. Baixar **[Gavvy-Setup-1.2.0.exe](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.0/Gavvy-Setup-1.2.0.exe)** e [verificar o download](#verificar-o-download).
+Já usa o Gavvy 1.2.0 do GitHub? Na central, selecionar **Atualizações → Verificar agora** para instalar a correção.
+
+1. Baixar **[Gavvy-Setup-1.2.1.exe](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.1/Gavvy-Setup-1.2.1.exe)** e [verificar o download](#verificar-o-download).
 2. Fechar o Gavvy ou a versão anterior pelo ícone perto do relógio, se já estiver em execução.
 3. Executar o instalador, escolher a pasta e definir as integrações com o Windows.
 4. Abrir **Gavetas → Criar gaveta** e arrastar os atalhos para dentro dela.
@@ -102,10 +104,10 @@ O atualizador verifica a assinatura **RSA de 3072 bits** do manifesto e compara 
 O instalador inicial ainda não tem assinatura Authenticode. O Windows pode exibir um aviso. Para conferir a integridade do arquivo, abrir o PowerShell na pasta do download e executar o comando abaixo.
 
 ```powershell
-Get-FileHash .\Gavvy-Setup-1.2.0.exe -Algorithm SHA256
+Get-FileHash .\Gavvy-Setup-1.2.1.exe -Algorithm SHA256
 ```
 
-Comparar o resultado com a linha de `Gavvy-Setup-1.2.0.exe` no [SHA256SUMS.txt da versão 1.2.0](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.0/SHA256SUMS.txt). Se os valores forem diferentes, não executar o arquivo.
+Comparar o resultado com a linha de `Gavvy-Setup-1.2.1.exe` no [SHA256SUMS.txt da versão 1.2.1](https://github.com/dev-davidandrade/gavvy/releases/download/v1.2.1/SHA256SUMS.txt). Se os valores forem diferentes, não executar o arquivo.
 
 ## Armazenamento local
 
@@ -119,9 +121,9 @@ Comparar o resultado com a linha de `Gavvy-Setup-1.2.0.exe` no [SHA256SUMS.txt d
 
 O Gavvy copia os atalhos `.lnk` e `.url`. Depois de confirmar que eles abrem pela gaveta, é possível remover os atalhos originais do desktop. Os programas, arquivos e pastas de destino precisam permanecer acessíveis.
 
-## Novidades da 1.2.0
+## Novidades da 1.2.1
 
-Novo nome, ícone e instalador. O Gavvy mantém a organização das gavetas e copia os atalhos disponíveis para um perfil próprio. [Consultar o histórico completo](CHANGELOG.md).
+undefined [Consultar o histórico completo](CHANGELOG.md).
 
 ## Suporte e licença
 
