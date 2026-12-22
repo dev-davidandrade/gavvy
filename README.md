@@ -129,7 +129,7 @@ Corrigimos um problema que fazia as gavetas aparecerem sobre outros aplicativos 
 
 Para [relatar um problema](https://github.com/dev-davidandrade/gavvy/issues/new), incluir as versões do Gavvy e do Windows e os passos para reproduzir o erro. Ocultar dados pessoais e caminhos privados nas capturas de tela.
 
-O Gavvy é gratuito para uso pessoal e profissional e tem código fechado. A revenda, o sublicenciamento e a distribuição de versões modificadas sem autorização são proibidos. [Ler os termos de uso](LICENSE.txt).
+O Gavvy é gratuito. O [código-fonte](https://github.com/dev-davidandrade/gavvy-source) está disponível sob a [GNU GPL versão 3](LICENSE.txt). Os pacotes publicados antes da abertura acompanham seus próprios termos.
 
 ---
 
@@ -141,6 +141,6 @@ Desenvolvido por **[David Daniel](https://www.linkedin.com/in/daviddaniel-andrad
 
 Se o Gavvy ajudou a organizar seu desktop, considere deixar uma estrela no repositório. ⭐
 
-© 2026 David Daniel. Todos os direitos reservados.
+© 2026 David Daniel. GPL-3.0-only.
 
 </div>
